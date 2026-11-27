@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+
+# Dataset crudo (91,5 MB): no se sube. Se descarga desde la fuente (ver README)
+data/raw/DataCoSupplyChainDataset.csv
